@@ -21,7 +21,7 @@ docker-machine create \
 docker-machine ls
 ```
 
-5 direct the docker client to the RaspberryPi and run commands:
+5. direct the Docker client to the RaspberryPi and run commands:
 
 ```bash
 eval $(docker-machine env zpi3)
