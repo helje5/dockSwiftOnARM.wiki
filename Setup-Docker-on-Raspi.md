@@ -17,3 +17,5 @@
   - `ssh pirate@THE-IP-ADDRESS`
     - `docker info`
     - `change password`
+
+4. Next you may want to setup your Mac to [remote control the Raspi Docker](Remote-Control-Raspi-Docker)
