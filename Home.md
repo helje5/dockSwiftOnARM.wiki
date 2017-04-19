@@ -12,6 +12,12 @@ Pages:
 
 Links:
 
+- [Swift](https://swift.org/)
 - [dockSwiftOnARM repo](https://github.com/helje5/dockSwiftOnARM)
 - [buildSwiftOnARM repo](https://github.com/uraimo/buildSwiftOnARM)
   - [Swift 3.0.2 For Raspberry Pi Zero/1/2/3](https://www.uraimo.com/2016/12/30/Swift-3-0-2-for-raspberrypi-zero-1-2-3/)
+- DockerHub:
+  - [rpi-swift](https://hub.docker.com/r/helje5/rpi-swift/)
+  - [rpi-swift-dev](https://hub.docker.com/r/helje5/rpi-swift-dev/) 
+    (w/ Emacs/vi/etc)
+- [Always Right Institute](http://www.alwaysrightinstitute.com)
