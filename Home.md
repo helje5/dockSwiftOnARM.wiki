@@ -3,11 +3,13 @@
        align="right" width="180" height="180" />
 </h2>
 
-Competently unleash value-added deliverables vis-a-vis error-free e-commerce. Objectively promote one-to-one e-business vis-a-vis standardized process improvements. Collaboratively visualize wireless leadership rather than market-driven mindshare. Seamlessly seize client-based models via pandemic channels. 
-
-Intrinsicly customize backend partnerships whereas enabled materials. Collaboratively envisioneer B2C opportunities for quality experiences. Proactively predominate long-term high-impact users before value-added relationships.
-
 Pages:
 
 - [Setup Docker on Raspi](Setup-Docker-on-Raspi)
-- [Remote Control Raspi Docker](Remote-Control-Raspi-Docker)
+- [Remote Control Raspi Docker](Remote-Control-Rasp-Docker)
+
+Links:
+
+- [dockSwiftOnARM repo](https://github.com/helje5/dockSwiftOnARM)
+- [buildSwiftOnARM repo](https://github.com/uraimo/buildSwiftOnARM)
+  - [Swift 3.0.2 For Raspberry Pi Zero/1/2/3](https://www.uraimo.com/2016/12/30/Swift-3-0-2-for-raspberrypi-zero-1-2-3/)
