@@ -6,7 +6,7 @@
 Pages:
 
 - [Setup Docker on Raspi](Setup-Docker-on-Raspi)
-- [Remote Control Raspi Docker](Remote-Control-Rasp-Docker)
+- [Remote Control Raspi Docker](Remote-Control-Raspi-Docker)
 
 Links:
 
