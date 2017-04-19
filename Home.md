@@ -6,7 +6,9 @@
 Pages:
 
 - [Setup Docker on Raspi](Setup-Docker-on-Raspi)
-- [Remote Control Raspi Docker](Remote-Control-Raspi-Docker)
+- [Remote Control Raspi Docker](Remote-Control-Rasp-Docker)
+- [Building Swift in a Docker container](Building-Swift-with--Docker)
+  (either on a real Raspi or in QEmu)
 
 Links:
 
