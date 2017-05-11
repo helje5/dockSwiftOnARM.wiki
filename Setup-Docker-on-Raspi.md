@@ -2,7 +2,7 @@
   - [Download Hypriot](https://blog.hypriot.com/downloads/) image: https://blog.hypriot.com/downloads/
   - `unzip`
   - insert an empty SD card into your Mac
-  - `diskutier list`
+  - `diskutil list`
   - `diskutil unmountdisk /dev/diskXYZ`
   - `sudo dd if=~/Downloads/hypriotos-rpi-v1.4.0.img of=/dev/diskXYZ bs=1m`
   - `diskutil unmountdisk /dev/diskXYZ`
