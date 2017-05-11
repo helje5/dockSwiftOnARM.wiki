@@ -13,6 +13,7 @@
   - find zPi3 IP address
     - grab your IP (e.g. ipconfig getifaddr en0)
     - `nmap -sP THE-IP-ADDRESS/24 | grep black-pearl`
+      - or on macOS: `ping black-pearl.local`
   - `ssh-copy-id pirate@zpi3` (default password is `hypriot`)
   - `ssh pirate@THE-IP-ADDRESS`
     - `docker info`
