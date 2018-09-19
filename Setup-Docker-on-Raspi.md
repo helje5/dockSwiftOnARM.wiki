@@ -1,3 +1,5 @@
+Note (2018-09-19): Even though it should still work, this is a little outdated. Hypriot now provides a tool called "flash" which obsoletes most of the steps.
+
 1. on the Mac (replace XYZ wit the disk number)
   - [Download Hypriot](https://blog.hypriot.com/downloads/) image: https://blog.hypriot.com/downloads/
   - `unzip`
