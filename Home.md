@@ -17,7 +17,9 @@ Links:
 - [buildSwiftOnARM repo](https://github.com/uraimo/buildSwiftOnARM)
   - [Swift 3.0.2 For Raspberry Pi Zero/1/2/3](https://www.uraimo.com/2016/12/30/Swift-3-0-2-for-raspberrypi-zero-1-2-3/)
 - DockerHub:
-  - [rpi-swift](https://hub.docker.com/r/helje5/rpi-swift/)
+  - [rpi-swift](https://hub.docker.com/r/helje5/rpi-swift/) (32-bit)
   - [rpi-swift-dev](https://hub.docker.com/r/helje5/rpi-swift-dev/) 
     (w/ Emacs/vi/etc)
+  - [arm64v8-swift](https://hub.docker.com/r/helje5/arm64v8-swift/) (64-bit)
+  - [arm64v8-swift-dev](https://hub.docker.com/r/helje5/arm64v8-swift-dev/) (64-bit)
 - [Always Right Institute](http://www.alwaysrightinstitute.com)
