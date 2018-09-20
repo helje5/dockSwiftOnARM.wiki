@@ -21,5 +21,5 @@ Links:
   - [rpi-swift-dev](https://hub.docker.com/r/helje5/rpi-swift-dev/) 
     (w/ Emacs/vi/etc)
   - [arm64v8-swift](https://hub.docker.com/r/helje5/arm64v8-swift/) (64-bit)
-  - [arm64v8-swift-dev](https://hub.docker.com/r/helje5/arm64v8-swift-dev/) (64-bit)
+  - [arm64v8-swift-dev](https://hub.docker.com/r/helje5/arm64v8-swift-dev/) (w/ Emacs/vi/etc)
 - [Always Right Institute](http://www.alwaysrightinstitute.com)
