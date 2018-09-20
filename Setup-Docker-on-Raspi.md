@@ -16,3 +16,7 @@
     - `change password`
 
 4. Next you may want to setup your Mac to [remote control the Raspi Docker](Remote-Control-Raspi-Docker)
+
+Finally, if you want to assign a different hostname, pre-install an SSH key, setup packages 
+or other more advanced stuff before flashing the image to the SD card, you can 
+use a `user-data.yml` configuration file. Checkout the [Cloud Init](Cloud-Init) page on how to do this.
