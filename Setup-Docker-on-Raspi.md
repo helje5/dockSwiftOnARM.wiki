@@ -3,6 +3,7 @@
   - `chmod +x flash`
   - `sudo mv flash /usr/local/bin/flash`
   - for 32-bit: `flash https://github.com/hypriot/image-builder-rpi/releases/download/v1.9.0/hypriotos-rpi-v1.9.0.img.zip`
+  - for 64-bit: `flash https://github.com/DieterReuter/image-builder-rpi64/releases/download/v20180429-184538/hypriotos-rpi64-v20180429-184538.img.zip`
   - insert SD card, follow instructions
 
 2. insert Hypriot SD card into RaspberryPi, connect to network, then power up and boot
