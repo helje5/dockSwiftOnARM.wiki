@@ -24,7 +24,7 @@ docker-machine ls
 5. direct the Docker client to the RaspberryPi and run commands:
 
 ```bash
-eval $(docker-machine env zpi3)
+eval $(docker-machine env raspberry)
 docker images
 docker ps
 docker run --rm helje5/rpi-swift swift --version
