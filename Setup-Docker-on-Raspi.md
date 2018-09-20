@@ -10,7 +10,7 @@
 
 3. on the Mac
   - to connect: `ssh pirate@blackpearl.local` (default password is `hypriot`)
-    - if you have a private SSH key setup: `ssh-copy-id pirate@zpi3`
+    - if you have a private SSH key setup: `ssh-copy-id pirate@blackpearl.local`
   - on the Raspi:
     - `docker info`
     - `change password`
